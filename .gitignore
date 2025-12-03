@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# User Config & Logs
+config.json
+debug.log
+
+# IDE
+.vscode/
+.idea/
